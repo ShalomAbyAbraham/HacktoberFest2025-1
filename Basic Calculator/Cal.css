@@ -9,7 +9,7 @@
     height:80%;
     min-width: 500px;
     min-height: 400px;
-    background-color: #949494;
+    background-color: #949487;
     margin:auto;
     margin-top:80px;
     border:2px solid #e2e0e0;
@@ -81,10 +81,11 @@
 
 .red
 {
-    background-color: #c14444;
+    background-color: #c14442;
 }
 
 #button-zero
 {
     width: 70%;
 }
+
